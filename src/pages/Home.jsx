@@ -6,7 +6,7 @@ function Home() {
 
   return (
     <Container className="mt-4">
-      <h1>Welcome to Peter's FakeStore</h1>
+      <h1>Welcome to FakeStore</h1>
       <p>
         Browse products, view details, and test creating, editing, and deleting
         items using FakeStoreAPI.
